@@ -13,7 +13,7 @@ export default function App() {
       borderRadius: '6px',
       cursor: 'pointer',
     }
-    return <button style={style}>Inline Styled Button</button>
+    return <button style={style}>Inlined Styled Button</button>
   }
 
   // --- CSS Module Component ---
